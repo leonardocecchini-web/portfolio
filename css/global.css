@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(17, 17, 132);
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+/* NAVBAR */
+ul {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    padding: 0;
+}
+
+li {
+    margin: 0 20px;
+}
+
+/* HEADER */
+header span {
+    color: rgb(244, 7, 7);
+    font-size: 30px;
+}
+
+header h2 {
+    color: rgb(214, 6, 6);
+    font-size: 30px;
+}
+
+/* HERO */
+.start {
+    text-align: center;
+    padding: 20px;
+    background-color: aqua;
+    border-radius: 20px;
+}
+
+/* PRESENTAZIONE */
+.presentazione {
+    padding: 20px;
+    background-color: rgb(198, 16, 161);
+    border-radius: 20px;
+}
+
+.presentazione h2 {
+    text-align: center;
+    padding: 20px;
+    color: rgb(243, 247, 22);
+}
+
+/* INTERESSI */
+.interessi {
+    padding: 20px;
+    background-color: rgb(126, 4, 8);
+    border-radius: 20px;
+}
+
+.interessi h3 {
+    text-align: center;
+    padding: 20px;
+    color: rgb(72, 199, 22);
+}
+
+/* OBIETTIVI */
+.obiettivi {
+    padding: 20px;
+    background-color: rgb(53, 26, 148);
+    border-radius: 20px;
+    box-shadow: 10px 10px 5px rgba(0,0,0,0.75);
+}
+
+.obiettivi h3 {
+    text-align: center;
+    padding: 20px;
+    color: red;
+}
+
+/* CARD PROGETTI */
+.card {
+    line-height: 1.8;
+    background-color: rgb(30, 30, 80);
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 20px;
+    width: 300px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.5);
+}
+
+.card h3 {
+    color: rgb(250, 7, 7);
+}
+
+.card p {
+    color: rgb(224, 127, 127);
+}
+
+/* MAIN */
+main {
+    line-height: 1.8;
+}
+
+/* LINK */
+a {
+    color: rgb(158, 167, 167);
+    padding: 10px;
+    display: inline-block;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+
+a:hover {
+    background-color: orangered;
+    border-radius: 20px;
+    transform: scale(1.1);
+}
+
+/* CONTATTI */
+.contatti h3 {
+    color: rgb(250, 7, 7);
+}
+
+.contatti p {
+    color: rgb(224, 127, 127);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+}
