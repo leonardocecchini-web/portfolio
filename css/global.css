@@ -5,12 +5,21 @@
 }
 
 body {
-    background-color: rgb(17, 17, 132);
+    background-color: #1e1e2f;
     font-family: Arial, Helvetica, sans-serif;
     color: white;
 }
 
-/* NAVBAR */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
 ul {
     display: flex;
     list-style: none;
@@ -18,18 +27,29 @@ ul {
     padding: 0;
 }
 
-li {
-    margin: 0 20px;
-}
 
-/* HEADER */
+/* Navbar */
+header {
+    display: flex;
+    justify-content: space-between; /* logo a sinistra, link a destra */
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #252545;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
 header span {
-    color: rgb(244, 7, 7);
+    color: #ff6f61;
     font-size: 30px;
+    display: flex;
+    align-items: center;
 }
 
-header h2 {
-    color: rgb(214, 6, 6);
+div.logo {
+    color: #ff6f61;
     font-size: 30px;
 }
 
@@ -37,40 +57,41 @@ header h2 {
 .start {
     text-align: center;
     padding: 20px;
-    background-color: aqua;
+    background-color: #4a90e2; 
+    color: white; 
     border-radius: 20px;
 }
 
 /* PRESENTAZIONE */
 .presentazione {
     padding: 20px;
-    background-color: rgb(198, 16, 161);
+    background-color: #8e44ad;
     border-radius: 20px;
 }
 
 .presentazione h2 {
     text-align: center;
     padding: 20px;
-    color: rgb(243, 247, 22);
+    color: #f1c40f;
 }
 
 /* INTERESSI */
 .interessi {
     padding: 20px;
-    background-color: rgb(126, 4, 8);
+    background-color: #c0392b;
     border-radius: 20px;
 }
 
 .interessi h3 {
     text-align: center;
     padding: 20px;
-    color: rgb(72, 199, 22);
+    color: #ecf0f1;
 }
 
 /* OBIETTIVI */
 .obiettivi {
     padding: 20px;
-    background-color: rgb(53, 26, 148);
+    background-color: #34495e;
     border-radius: 20px;
     box-shadow: 10px 10px 5px rgba(0,0,0,0.75);
 }
@@ -78,13 +99,13 @@ header h2 {
 .obiettivi h3 {
     text-align: center;
     padding: 20px;
-    color: red;
+    color:  #f39c12;
 }
 
 /* CARD PROGETTI */
 .card {
     line-height: 1.8;
-    background-color: rgb(30, 30, 80);
+    background-color: #2c3e50;
     padding: 20px;
     margin: 20px auto;
     border-radius: 20px;
@@ -93,11 +114,11 @@ header h2 {
 }
 
 .card h3 {
-    color: rgb(250, 7, 7);
+    color: #e74c3c;
 }
 
 .card p {
-    color: rgb(224, 127, 127);
+    color:#ecf0f1;
 }
 
 /* MAIN */
@@ -107,30 +128,44 @@ main {
 
 /* LINK */
 a {
-    color: rgb(158, 167, 167);
+    color: #d0d0d0;
     padding: 10px;
     display: inline-block;
     text-decoration: none;
-    transition: transform 0.2s ease;
+    font-size: 16px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: background-color 0.3s, transform 0.3s;
 }
 
 a:hover {
-    background-color: orangered;
+    background-color: #ff7f50;
     border-radius: 20px;
     transform: scale(1.1);
 }
-
 /* CONTATTI */
 .contatti h3 {
-    color: rgb(250, 7, 7);
+    color: #e67e22;
 }
 
 .contatti p {
-    color: rgb(224, 127, 127);
+    color: #ecf0f1;
 }
 
 /* FOOTER */
 footer {
     text-align: center;
     padding: 20px;
+}
+.logo-img {
+    width: 100px; 
+    height: 100px;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
 }
