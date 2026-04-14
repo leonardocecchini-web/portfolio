@@ -1,11 +1,10 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home</title>
     <link rel="stylesheet" href="css/global.css" />
-    <link rel="icon" href="images/favicon-16x16.png" type="image/png">
 </head>
 <body>
      <header>
@@ -51,6 +50,9 @@
             <li>Lavorare all'estero</li>
         </ul>
     </section>
+    <button onclick="saluta()">Cliccami</button>
+    <button onclick="cambiaTema()">🌙</button>
+    <button onclick="mostraProgetti()">Mostra/Nascondi progetti</button>
         </main>
         
 <footer>
@@ -62,5 +64,90 @@
         </ul>
         </nav>
 </footer>
+<script src="js/script.js"></script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Portfolio</title>
+
+    <link rel="stylesheet" href="css/global.css" />
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        Leonardo Cecchini
+        <img src="images/Logo-Leonardo.png" alt="Logo" class="logo-img">
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="progetti.html">Progetti</a></li>
+            <li><a href="contatti.html">Contatti</a></li>
+        </ul>
+    </nav>
+
+    <button id="themeBtn">🌙</button>
+</header>
+
+<main>
+
+<section class="start">
+    <h1>Ciao, sono Leonardo</h1>
+    <p>Sto diventando Web Developer</p>
+    <a href="progetti.html">Scopri i miei progetti</a>
+</section>
+
+<section class="presentazione">
+    <h2>Chi sono?</h2>
+    <p>
+        Mi chiamo Leonardo Cecchini, ho 21 anni e sto studiando HTML, CSS e JavaScript.
+    </p>
+</section>
+
+<section class="interessi">
+    <h3>I miei interessi</h3>
+    <ul>
+        <li>Viaggiare</li>
+        <li>Programmazione</li>
+        <li>Boxe</li>
+    </ul>
+</section>
+
+<section class="obiettivi">
+    <h3>I miei obiettivi</h3>
+    <ul>
+        <li>Imparare HTML, CSS, JavaScript</li>
+        <li>Diventare Web Developer</li>
+        <li>Lavorare all'estero</li>
+    </ul>
+</section>
+
+<!-- BOTTONI JS -->
+<div class="actions">
+    <button onclick="toggleProgetti()">Mostra/Nascondi sezione interessi</button>
+</div>
+
+</main>
+
+<footer>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="progetti.html">Progetti</a></li>
+            <li><a href="contatti.html">Contatti</a></li>
+        </ul>
+    </nav>
+</footer>
+
+<script src="js/script.js"></script>
+
 </body>
 </html>
